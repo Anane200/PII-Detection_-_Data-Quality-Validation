@@ -1,0 +1,21 @@
+VALIDATION RESULTS
+==================
+
+PASS: 5 rows passed all checks
+FAIL: 5 rows failed
+
+FAILURES BY COLUMN:
+-------------------
+first_name:
+- Row 4: Empty (should be non-empty)
+
+date_of_birth:
+- Row 5: '1975/05/10' (wrong format, should be YYYY-MM-DD)
+- Row 7: 'invalid_date' (invalid date value)
+
+account_status:
+- Row 5: Empty
+
+phone:
+- Row 9: '555.789.0123' (non-standard format)
+- Row 10: '5557890123' (no formatting)

@@ -1,0 +1,50 @@
+PIPELINE EXECUTION REPORT
+=========================
+Timestamp: 2026-02-17 13:44:30.108333
+
+Stage: LOAD
+Loading data...
+
+Stage: LOAD
+✓ Loaded customers_raw.csv
+- 10 rows, 10 columns
+
+Stage: ANALYZE
+Running exploratory data quality analysis...
+
+Stage: ANALYZE
+✓ Generated data_quality_report.txt
+
+Stage: DETECT PII
+Detecting PII...
+
+Stage: DETECT PII
+✓ Generated pii_detection_report.txt
+
+Stage: VALIDATE (Raw)
+Validating raw data...
+
+Stage: VALIDATE (Raw)
+✓ Generated validation_results_raw.txt
+
+Stage: CLEAN
+Cleaning data...
+
+Stage: CLEAN
+✓ Data cleaned and saved to c:\Users\RichardAnaneSarfo\Desktop\Data Validation\outputs\customers_cleaned.csv
+
+Stage: VALIDATE (Cleaned)
+Validating cleaned data...
+
+Stage: VALIDATE (Cleaned)
+✓ Generated validation_results_cleaned.txt
+
+Stage: MASK
+Masking PII...
+
+Stage: MASK
+✓ Data masked and saved to c:\Users\RichardAnaneSarfo\Desktop\Data Validation\outputs\customers_masked.csv
+
+Stage: SUMMARY
+Pipeline execution completed successfully.
+

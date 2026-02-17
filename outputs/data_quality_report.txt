@@ -1,0 +1,35 @@
+DATA QUALITY PROFILE REPORT
+===========================
+
+COMPLETENESS:
+- customer_id: 100.0% (0 missing)
+- first_name: 90.0% (1 missing)
+- last_name: 90.0% (1 missing)
+- email: 100.0% (0 missing)
+- phone: 100.0% (0 missing)
+- date_of_birth: 100.0% (0 missing)
+- address: 80.0% (2 missing)
+- income: 90.0% (1 missing)
+- account_status: 90.0% (1 missing)
+- created_date: 100.0% (0 missing)
+
+DATA TYPES:
+- customer_id: int64 (Example: 1)
+- first_name: object (Example: John)
+- last_name: object (Example: Doe)
+- email: object (Example: john.doe@gmail.com)
+- phone: object (Example: 555-123-4567)
+- date_of_birth: object (Example: 1985-03-15)
+- address: object (Example: 123 Main St New York NY 10001)
+- income: float64 (Example: 75000.0)
+- account_status: object (Example: active)
+- created_date: object (Example: 2024-01-10)
+
+QUALITY ISSUES:
+1. No duplicate customer_ids found.
+2. Invalid dates found in date_of_birth: 1 rows (e.g., 'invalid_date')
+
+SEVERITY:
+- Critical: Invalid dates, Duplicate IDs
+- High: Invalid account status
+- Medium: Missing values
